@@ -6,9 +6,10 @@
   </p>
 
   <p align="center">
-    <a href="https://ap1311.github.io/Shalibhadra-Traders/">
+    <a href="https://aaravshah1311.github.io/Shalibhadra-Traders/">
       <img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-00dc82?style=for-the-badge&logo=github" alt="Live Demo" />
     </a>
+    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" />
     <img src="https://img.shields.io/badge/Status-Active-0ea5e9?style=for-the-badge" alt="Status" />
     <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20Bootstrap%20%7C%20JavaScript-7c3aed?style=for-the-badge" alt="Frontend" />
   </p>
@@ -16,7 +17,7 @@
 
 ---
 
-<h3 align="center">➡️ Visit: <a href="https://ap1311.github.io/Shalibhadra-Traders/">Shalibhadra Traders Website</a></h3>
+<h3 align="center">➡️ Visit: <a href="https://aaravshah1311.github.io/Shalibhadra-Traders/">Shalibhadra Traders Website</a></h3>
 
 ---
 
@@ -91,13 +92,13 @@ Shalibhadra-Traders/
 ### Option 1: Use Live Version (Recommended)
 Open directly in your browser:
 
-➡️ **https://ap1311.github.io/Shalibhadra-Traders/**
+➡️ **https://aaravshah1311.github.io/Shalibhadra-Traders/**
 
 ### Option 2: Run Locally
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ap1311/Shalibhadra-Traders.git
+   git clone https://github.com/aaravshah1311/Shalibhadra-Traders.git
    cd Shalibhadra-Traders
    ```
 
@@ -152,8 +153,11 @@ These help improve visibility and consistency across search and social platforms
 **Aarav Shah**
 
 - GitHub: https://github.com/aaravshah1311/
-- Portfolio: https://aaravshah1311.is-great.net
 - Email: aaravprogrammers@gmail.com
+
+## ?? License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
